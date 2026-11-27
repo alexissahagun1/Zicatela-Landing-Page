@@ -42,6 +42,13 @@ yarn-error.log*
 # visual brainstorming sessions
 .superpowers/
 
+# scraper / SEO research dumps
+.firecrawl/
+
+# browser QA harness artifacts
+.expect/
+dogfood-output/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
