@@ -12,7 +12,7 @@ test("the booking button links directly to Casita Homes before hydration", () =>
     </LanguageProvider>,
   );
 
-  assert.match(html, /^<a [^>]*href="https:\/\/casitahomes\.com\/properties\/zii"[^>]*>Reservar ahora<\/a>$/);
+  assert.match(html, /^<a [^>]*href="https:\/\/casitahomes\.com\/properties\/zii"[^>]*>Reserva tu estancia<\/a>$/);
   assert.doesNotMatch(html, /target="_blank"/);
 });
 

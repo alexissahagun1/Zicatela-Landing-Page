@@ -16,7 +16,7 @@ listed with dimensions in `lib/gallery-photos.ts`.
 
 ## Booking
 
-The [Figma button](https://www.figma.com/design/kBV0x5rS10r7LvEpmeDDeu/CASA-ZII--Copia-Reservar-?node-id=4001-15) is mounted once in the root layout. **Reservar ahora** / **Book now** opens [Casita Homes](https://casitahomes.com/properties/zii) in the same tab. The button and the legacy `/booking` redirect share `BOOKING_URL` in `lib/site.ts`. Casita Homes handles dates, availability, pricing and booking on its own site.
+The [Figma button](https://www.figma.com/design/kBV0x5rS10r7LvEpmeDDeu/CASA-ZII--Copia-Reservar-?node-id=4001-15) is mounted once in the root layout. **Reserva tu estancia** / **Book your stay** opens [Casita Homes](https://casitahomes.com/properties/zii) in the same tab. The button and the legacy `/booking` redirect share `BOOKING_URL` in `lib/site.ts`. Casita Homes handles dates, availability, pricing and booking on its own site.
 
 ## Spec vs Figma (2026-08-23)
 
