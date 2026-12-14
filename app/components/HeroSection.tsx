@@ -1,4 +1,4 @@
-// Figma 2007:16 "Video banner": 1920×946, capped so the page title shows above the booking bar on laptops.
+// Figma 2007:16 "Video banner": 1920×946, capped so the page title shows above the booking button on laptops.
 export default function HeroSection() {
   return (
     <section className="w-full overflow-hidden bg-black pt-16 md:pt-[var(--nav-h)]">

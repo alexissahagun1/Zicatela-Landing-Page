@@ -99,7 +99,7 @@ export default function HousePage({ hero, symbol, title, intro, introHeight, int
       <NavigationBar />
 
       <main className="pt-16 md:pt-[var(--nav-h)]">
-        {/* Hero 1920×946 with the brand symbol centred, capped so the title still shows above the booking bar. */}
+        {/* Hero 1920×946 with the brand symbol centred, capped so the title still shows above the booking button. */}
         <section className="relative h-[56vw] w-full md:h-[max(300px,min(calc(var(--f)*946),calc(100svh-var(--nav-h)-220px)))]">
           <Image
             src={hero.src}

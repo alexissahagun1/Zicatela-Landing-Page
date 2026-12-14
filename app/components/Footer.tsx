@@ -23,7 +23,7 @@ export default function Footer() {
 
   return (
     <footer className="w-full bg-[var(--page-bg)]">
-      <div className="relative mx-auto flex min-h-[372px] w-full max-w-[1280px] flex-col overflow-hidden px-6 pb-10 pt-4 text-black md:block md:h-[372px] md:min-h-0 md:px-0 md:pb-0 md:pt-0">
+      <div className="relative mx-auto flex min-h-[372px] w-full max-w-[1280px] flex-col overflow-hidden px-6 pb-[calc(5rem+env(safe-area-inset-bottom))] pt-4 text-black md:block md:h-[372px] md:min-h-0 md:px-0 md:pb-0 md:pt-0">
         <Link
           href="https://instagram.com/casazii"
           target="_blank"

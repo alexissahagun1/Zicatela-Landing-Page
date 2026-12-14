@@ -156,8 +156,8 @@ test("empty map container is hidden until it is ready", () => {
   );
 });
 
-test("the floating reservation bar remains mounted globally", () => {
-  assert.match(layout, /<StickyBookingBar \/>/);
+test("the floating reservation button remains mounted globally", () => {
+  assert.match(layout, /<BookNowButton \/>/);
 });
 
 test("newsletter follows the Figma promotion block and uses Brevo server-side", () => {

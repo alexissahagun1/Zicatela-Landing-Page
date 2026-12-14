@@ -16,12 +16,10 @@ export default function NavigationBar() {
     es: {
       casaCampeche: "● CASA CAMPECHE",
       casaPalmas: "▲ CASA PALMAS",
-      book: "Reservar",
     },
     en: {
       casaCampeche: "● CASA CAMPECHE",
       casaPalmas: "▲ CASA PALMAS",
-      book: "Book Now",
     },
   };
 
@@ -33,10 +31,6 @@ export default function NavigationBar() {
     language === "es" ? "Cambiar a inglés" : "Cambiar a español";
 
   const closeMobileMenu = () => setIsMobileMenuOpen(false);
-  const openDirectReservation = () => {
-    closeMobileMenu();
-    window.dispatchEvent(new Event("casa-zii:open-reservation"));
-  };
 
   useEffect(() => {
     document.body.style.overflow = isMobileMenuOpen ? "hidden" : "";
@@ -100,18 +94,8 @@ export default function NavigationBar() {
         <div className="flex items-center justify-self-end gap-2 md:gap-4 lg:gap-6">
           <button
             type="button"
-            onClick={openDirectReservation}
-            className="order-1 md:hidden"
-          >
-            <span className="flex h-[38px] w-[96px] items-center justify-center bg-[#A04E39] text-[14px] leading-[16px] text-white hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A04E39] md:h-[37px] md:w-[133px] md:text-[20px] md:leading-[22px]">
-              {currentNavText.book}
-            </span>
-          </button>
-
-          <button
-            type="button"
             onClick={() => setIsMobileMenuOpen((open) => !open)}
-            className="order-2 flex h-11 w-11 flex-col items-center justify-center gap-1.5 p-0 md:hidden"
+            className="flex h-11 w-11 flex-col items-center justify-center gap-1.5 p-0 md:hidden"
             aria-expanded={isMobileMenuOpen}
             aria-label={isMobileMenuOpen ? "Cerrar menú" : "Abrir menú"}
           >

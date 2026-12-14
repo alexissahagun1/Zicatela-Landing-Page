@@ -1,29 +1,17 @@
 "use client";
 
-import { useLanguage } from '../contexts/LanguageContext';
+import { BOOKING_URL } from "@/lib/site";
+import { useLanguage } from "../contexts/LanguageContext";
 
-interface BookNowButtonProps {
-  variant?: 'primary' | 'secondary';
-  className?: string;
-}
-
-export default function BookNowButton({ variant = 'primary', className = '' }: BookNowButtonProps) {
+export default function BookNowButton() {
   const { language } = useLanguage();
-  
-  const baseClasses = "text-white flex items-center justify-center transition-opacity duration-200 hover:opacity-90";
-  
-  const variantClasses = variant === 'primary' 
-    ? "w-[133px] h-[37px] bg-[#A04E39] text-[20px] leading-[22px]" 
-    : "w-[175.44px] h-[58.28px] bg-[#222222] text-[24px] leading-[27px]";
-  
-  const buttonText = language === 'es' ? 'Reservar' : 'Book Now';
-  const openDirectReservation = () => {
-    window.dispatchEvent(new Event("casa-zii:open-reservation"));
-  };
-  
+
   return (
-    <button type="button" onClick={openDirectReservation} className={`${baseClasses} ${variantClasses} ${className}`}>
-      {buttonText}
-    </button>
+    <a
+      href={BOOKING_URL}
+      className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-1/2 z-30 flex h-[clamp(48px,calc(var(--f)*63),63px)] w-[clamp(280px,calc(var(--f)*447),447px)] max-w-[calc(100%-2rem)] -translate-x-1/2 items-center justify-center rounded-[50px] bg-[#a04e39f7] font-[family-name:var(--font-courier)] text-[clamp(20px,calc(var(--f)*32),32px)] leading-none text-[#efefef] uppercase transition-colors hover:bg-[#883f2d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#222]"
+    >
+      {language === "es" ? "Reservar ahora" : "Book now"}
+    </a>
   );
 }
